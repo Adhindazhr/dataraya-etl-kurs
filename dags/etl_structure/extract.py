@@ -27,7 +27,7 @@ def extract_kurs_v2(output_path="raw_kurs_v2.json"):
         json.dump(data_mentah, file, indent=4)
         
     print(f"[EXTRACT SUKSES] Berhasil menarik {len(data_mentah)} record kurs ke '{output_path}'.")
-    return data_mentah
+    return output_path
 
 # Pengujian mandiri di Windows: python extract.py
 if __name__ == "__main__":

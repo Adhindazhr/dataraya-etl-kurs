@@ -58,7 +58,7 @@ def transform_kurs_v2(input_path="raw_kurs_v2.json", output_path="clean_kurs_v2.
     df.to_csv(output_path, index=False)
     print(f"[TRANSFORM SUKSES] {len(df)} baris data bersih disimpan ke '{output_path}'.")
     print(df.head(10).to_string(index=False))
-    return df
+    return output_path
 
 # Pengujian mandiri: python transform.py
 if __name__ == "__main__":
