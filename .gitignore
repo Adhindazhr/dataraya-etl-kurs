@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ETL staging / hasil pengujian lokal
+*.csv
+clean_kurs_v2.csv
